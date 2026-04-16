@@ -1,0 +1,27 @@
+path: D:/road_sign_dashcam/dataset
+
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+ 0: Men at Work
+ 1: Pedestrian Crossing
+ 2: Speed Breaker
+ 3: No Entry
+ 4: Stop
+ 5: Go Slow
+ 6: U-Turn prohibited
+ 7: Accident prone zone
+ 8: Sharp turn
+ 9: Narrow road
+ 10: School zone
+ 11: Barricades
+ 12: Traffic cones
+ 13: Three way Junction
+ 14: Speed Limit 10
+ 15: Speed Limit 20
+ 16: Speed Limit 30
+ 17: Speed Limit 40
+ 18: Speed Limit 50
+ 19: Speed Limit 60
